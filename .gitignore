@@ -1,0 +1,25 @@
+# Dependencies (reinstalled from package-lock.json with npm ci)
+node_modules/
+
+# Build and test output (generated, never edited by hand)
+dist/
+coverage/
+
+# Secrets: never commit real env files. .env.example (placeholders only) is allowed.
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor clutter
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Claude Code personal settings (may contain local permissions)
+.claude/settings.local.json
