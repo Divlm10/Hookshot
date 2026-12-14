@@ -56,3 +56,14 @@ once you understand it. Interviewers love "what I considered and why I chose thi
 - Problem: how do we structure the system?
 - Choice: the same repo builds two entry points: `server` and `worker`, sharing the database.
 - Why: Independent scaling and failure isolation without the overhead of microservices.
+
+## D8. TypeScript pinned to 6.0, not 7.0
+- Problem: TypeScript 7.0 (the new native compiler) is the latest release, but the current typescript-eslint
+  (8.x) only supports TypeScript below 6.1. Installing 7.0 would break linting.
+- Options: TypeScript 7.0 without typescript-eslint; TypeScript 7.0 with a pre-release typescript-eslint;
+  TypeScript 6.0 with the stable typescript-eslint.
+- Choice: TypeScript `~6.0.3` (patch updates only) with stable typescript-eslint.
+- Why: Linting is part of our definition of done, and stable tooling beats the newest compiler for a learning
+  project. The language features we use are the same in 6.0 and 7.0.
+- Trade-offs: Slower type-checking than 7.0's native compiler (irrelevant at this project size). Revisit when
+  typescript-eslint supports TypeScript 7.

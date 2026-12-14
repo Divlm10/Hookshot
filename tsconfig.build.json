@@ -1,0 +1,12 @@
+{
+  // Used by `npm run build`: compiles only src/ into dist/. Tests are never shipped.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rootDir": "src",
+    "outDir": "dist",
+    // Maps dist/*.js back to src/*.ts so stack traces point at the TypeScript lines.
+    "sourceMap": true
+  },
+  "include": ["src"]
+}

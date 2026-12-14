@@ -4,7 +4,7 @@ Tick items off as you go. Each week ends with something that runs, is committed,
 interview notes. Step numbers match GETTING-STARTED.md.
 
 ## Week 0: Setup and warm-up (2-3 days)
-- [ ] Tools installed, repo created and pushed to GitHub, Claude Code working in VS Code
+- [ done ] Tools installed, repo created and pushed to GitHub, Claude Code working in VS Code
 - [ ] Read GETTING-STARTED.md sections 1-3 and the architecture doc
 - [ ] Refresh SQL: indexes, transactions, row locks, unique constraints
 

@@ -1,0 +1,36 @@
+{
+  // Used by `npm run typecheck` and your editor. Checks src/ and test/, emits nothing.
+  // The build uses tsconfig.build.json, which extends this file.
+  "compilerOptions": {
+    // Which JavaScript version to output and which built-in APIs exist. Node 26 supports ES2024 fully.
+    "target": "ES2024",
+    "lib": ["ES2024"],
+
+    // Node's real ES-module rules: imports need file extensions, and package.json "type": "module" applies.
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    // Only load Node's type definitions globally (process, Buffer, ...), nothing else by accident.
+    "types": ["node"],
+
+    // Type-only imports must say `import type`, so it is obvious what disappears at runtime.
+    "verbatimModuleSyntax": true,
+    // Lets us write `import express from 'express'` for CommonJS packages like Express.
+    "esModuleInterop": true,
+
+    // The safety net: no implicit any, null/undefined must be handled, and more.
+    "strict": true,
+    // arr[i] and obj[key] might be undefined, so TypeScript makes you check.
+    "noUncheckedIndexedAccess": true,
+    // Every code path in a function that returns a value must return one.
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // Don't type-check library .d.ts files (faster; their bugs are not ours to fix).
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "noEmit": true
+  },
+  "include": ["src", "test"]
+}

@@ -1,0 +1,7 @@
+# Generated
+dist/
+coverage/
+package-lock.json
+
+# Hand-written docs: keep their formatting as written
+*.md
